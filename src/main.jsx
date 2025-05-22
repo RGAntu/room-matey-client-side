@@ -7,11 +7,34 @@ import {
   createBrowserRouter,
   RouterProvider,
 } from "react-router";
+import MainLayout from './layouts/MainLayout.jsx';
+import Home from './pages/Home.jsx';
+import AddRoommate from './pages/addRoommate/AddRoommate.jsx';
+import BrowseListings from './pages/browseListing/BrowseListings.jsx';
+import MyLIstings from './pages/myListing/MyLIstings.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <div>Hello World</div>,
+    element: <MainLayout></MainLayout>,
+    children:[
+      {
+        index: true,
+        element: <Home></Home>
+      },
+      {
+        path:"addRoommate",
+        element: <AddRoommate></AddRoommate>,
+      },
+      {
+        path:"browseListings",
+        element: <BrowseListings></BrowseListings>
+      },
+      {
+        path: "myListings",
+        element: <MyLIstings></MyLIstings>
+      }
+    ]
   },
 ]);
 

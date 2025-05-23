@@ -5,8 +5,22 @@ const AddRoommate = () => {
     e.preventDefault();
     const form = e.target;
     const formData = new FormData(form);
-    const roomMateData = Object.fromEntries(formData.entries());
-    console.log(roomMateData);
+    const addRoomMate = Object.fromEntries(formData.entries());
+    console.log(addRoomMate);
+
+    fetch("http://localhost:3000/addRoomMates", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+      },
+      body: JSON.stringify(addRoomMate),
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.insertedId) {
+          console.log("Added Successfully");
+        }
+      });
   };
   return (
     <div className="md:w-8/12 lg:w-8/12 mx-auto p-10">

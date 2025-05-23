@@ -112,15 +112,16 @@ const AddRoommate = () => {
             />
           </fieldset>
           {/* available */}
-          <fieldset className="fieldset bg-base-200 border-base-300 rounded-box  border p-4">
-            <label>Available</label>
-            <div className="space-y-3  mt-2">
+          <fieldset className="fieldset bg-base-200 border-base-300 rounded-box border p-4">
+            <legend className="font-semibold">Availability</legend>
+            <div className="space-y-3 mt-2">
               <div>
-                <input type="radio" name="radio-1" /> <label>Available</label>
+                <input type="radio" name="availability" value="Available" />
+                <label className="ml-2">Available</label>
               </div>
               <div>
-                <input type="radio" name="radio-1" />{" "}
-                <label>Not Available</label>
+                <input type="radio" name="availability" value="Not Available" />
+                <label className="ml-2">Not Available</label>
               </div>
             </div>
           </fieldset>

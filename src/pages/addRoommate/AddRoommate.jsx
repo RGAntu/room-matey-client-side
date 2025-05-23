@@ -1,4 +1,5 @@
 import React from "react";
+import Swal from "sweetalert2";
 
 const AddRoommate = () => {
   const handleAddRoomMate = (e) => {
@@ -18,7 +19,11 @@ const AddRoommate = () => {
       .then((res) => res.json())
       .then((data) => {
         if (data.insertedId) {
-          console.log("Added Successfully");
+          Swal.fire({
+            title: "Added Successfully!",
+            icon: "success",
+            draggable: true,
+          });
         }
       });
   };
@@ -127,7 +132,6 @@ const AddRoommate = () => {
               className="input w-full"
               name="email"
               placeholder="email"
-              disabled
             />
           </fieldset>
           <fieldset className="fieldset bg-base-200 border-base-300 rounded-box border p-4">
@@ -137,7 +141,6 @@ const AddRoommate = () => {
               className="input w-full"
               name="userName"
               placeholder="user-name "
-              disabled
             />
           </fieldset>
         </div>

@@ -1,7 +1,22 @@
-import React from "react";
-import { NavLink } from "react-router";
+import React, { use } from "react";
+import { Link, NavLink } from "react-router";
+import { AuthContext } from "../contexts/AuthContext";
+import { toast } from "react-toastify";
+import { FaUserCircle } from "react-icons/fa";
 
 const Header = () => {
+  const { user, logOut } = use(AuthContext);
+
+  const handleLogOut = () => {
+    console.log("user Log Out");
+    logOut()
+      .then(() => {
+        toast.success("Login Successfull!");
+      })
+      .catch((error) => {
+        toast.error("Login out failed: " + error.message);
+      });
+  };
   const links = (
     <>
       <li>
@@ -64,8 +79,27 @@ const Header = () => {
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">{links}</ul>
       </div>
-      <div className="navbar-end">
-        <a className="btn">Login</a>
+      <div className="navbar-end flex  gap-5">
+        <div className=" hidden hover:block md:block lg:block">{user && user.name}</div>
+
+        <img
+          className="w-12 rounded-full"
+          src={`${user ? user.photoURL : <FaUserCircle size={24} />}`}
+          alt=""
+        />
+        {user ? (
+          <button
+            onClick={handleLogOut}
+            className="btn bg-[#A7D477] text-white"
+          >
+            {" "}
+            LogOut
+          </button>
+        ) : (
+          <Link to="/auth/login" className="btn bg-[#A7D477] text-white">
+            Login
+          </Link>
+        )}
       </div>
     </div>
   );

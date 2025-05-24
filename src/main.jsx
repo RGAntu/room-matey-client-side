@@ -13,6 +13,10 @@ import AddRoommate from './pages/addRoommate/AddRoommate.jsx';
 import BrowseListings from './pages/browseListing/BrowseListings.jsx';
 import MyLIstings from './pages/myListing/MyLIstings.jsx';
 import Error from './components/Error.jsx';
+import Login from './pages/Login.jsx';
+import SignUp from './pages/SignUp.jsx';
+import AuthProvider from './contexts/AuthProvider.jsx';
+import PrivateRoute from './contexts/PrivateRoute.jsx';
 
 const router = createBrowserRouter([
   {
@@ -26,17 +30,25 @@ const router = createBrowserRouter([
       },
       {
         path:"addRoommate",
-        element: <AddRoommate></AddRoommate>,
+        element: <PrivateRoute><AddRoommate></AddRoommate> </PrivateRoute> ,
       },
       {
         path:"browseListings",
-        element: <BrowseListings></BrowseListings>
+        element: <PrivateRoute><BrowseListings></BrowseListings></PrivateRoute> 
       },
       {
         path: "myListings",
-        element: <MyLIstings></MyLIstings>
+        element: <PrivateRoute> <MyLIstings></MyLIstings></PrivateRoute> 
       }
     ]
+  },
+  {
+    path:"login",
+    element: <Login></Login>
+  },
+  {
+    path: "signUp",
+    element: <SignUp></SignUp>
   },
   {
     path: "/*",
@@ -46,6 +58,8 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <AuthProvider>
     <RouterProvider router={router} />
+    </AuthProvider>
   </StrictMode>,
 )

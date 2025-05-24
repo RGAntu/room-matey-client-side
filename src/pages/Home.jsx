@@ -1,6 +1,8 @@
 import React from "react";
 import { useLoaderData } from "react-router"; 
 import AddRoommateCard from "../components/AddRoommateCard";
+import Slider from '../components/Slider';
+
 
 const Home = () => {
   const addRoomMates = useLoaderData();
@@ -11,8 +13,12 @@ const Home = () => {
   );
 
   return (
-    <div className="py-10">
-      <div className="text-center space-y-4 mb-10">
+    <div>
+      <div>
+
+      <Slider></Slider>
+      </div>
+      <div className="text-center space-y-4 mb-10 pt-10">
         <h2 className="text-3xl font-medium">Find a roommate. Live better.</h2>
         <p className="text-gray-600">
           The easiest way to meet people you'll actually want to live with.
@@ -21,7 +27,7 @@ const Home = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 w-11/12 mx-auto py-10">
         {availableRoommates.slice(0, 6).map((roommate) => (
           <AddRoommateCard key={roommate._id} addRoomMate={roommate} />
         ))}

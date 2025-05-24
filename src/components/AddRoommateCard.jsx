@@ -3,7 +3,7 @@ import React from "react";
 const AddRoommateCard = ({ addRoomMate }) => {
   const { title, availability } = addRoomMate;
   return (
-    <div className="card bg-pink-300 shadow-sm ">
+    <div className="card bg-[#8A77D4] shadow-sm ">
       <div className="card-body">
         <h3 className="text-lg font-medium">{title}</h3>
         <p className="">{availability}</p>

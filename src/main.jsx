@@ -12,6 +12,7 @@ import Home from './pages/Home.jsx';
 import AddRoommate from './pages/addRoommate/AddRoommate.jsx';
 import BrowseListings from './pages/browseListing/BrowseListings.jsx';
 import MyLIstings from './pages/myListing/MyLIstings.jsx';
+import Error from './components/Error.jsx';
 
 const router = createBrowserRouter([
   {
@@ -37,6 +38,10 @@ const router = createBrowserRouter([
       }
     ]
   },
+  {
+    path: "/*",
+    element: <Error></Error>,
+  }
 ]);
 
 createRoot(document.getElementById('root')).render(

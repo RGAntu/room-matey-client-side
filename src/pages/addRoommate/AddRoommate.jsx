@@ -28,7 +28,7 @@ const AddRoommate = () => {
       });
   };
   return (
-    <div className="md:w-8/12 lg:w-8/12 mx-auto p-10">
+    <div className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10">
       <div className="my-10 text-center">
         <h2 className="text-3xl font-medium">Add to Find Roommate</h2>
       </div>

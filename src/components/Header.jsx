@@ -96,7 +96,7 @@ const Header = () => {
             LogOut
           </button>
         ) : (
-          <Link to="/auth/login" className="btn bg-[#A7D477] text-white">
+          <Link to="/login" className="btn bg-[#A7D477] text-white">
             Login
           </Link>
         )}

@@ -17,6 +17,7 @@ import Login from './pages/Login.jsx';
 import SignUp from './pages/SignUp.jsx';
 import AuthProvider from './contexts/AuthProvider.jsx';
 import PrivateRoute from './contexts/PrivateRoute.jsx';
+import ViewDetails from './pages/ViewDetails.jsx';
 
 const router = createBrowserRouter([
   {
@@ -25,7 +26,7 @@ const router = createBrowserRouter([
     children:[
       {
         index: true,
-        loader: () => fetch("http://localhost:3000/addRoomMates"),
+        loader: () => fetch("https://room-matey-server.vercel.app/addRoomMates"),
         element: <Home></Home>
       },
       {
@@ -34,13 +35,20 @@ const router = createBrowserRouter([
       },
       {
         path:"browseListings",
-        element: <PrivateRoute><BrowseListings></BrowseListings></PrivateRoute> 
+        loader: () => fetch("https://room-matey-server.vercel.app/addRoomMates"),
+        element: <BrowseListings></BrowseListings>
       },
       {
         path: "myListings",
+         loader: () => fetch("https://room-matey-server.vercel.app/addRoomMates"),
         element: <PrivateRoute> <MyLIstings></MyLIstings></PrivateRoute> 
       }
     ]
+  },
+  {
+    path:"viewDetails",
+    loader: () => fetch("https://room-matey-server.vercel.app/addRoomMates"),
+    element: <PrivateRoute>  <ViewDetails></ViewDetails> </PrivateRoute>
   },
   {
     path:"login",

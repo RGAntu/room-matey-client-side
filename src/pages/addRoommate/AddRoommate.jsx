@@ -9,7 +9,7 @@ const AddRoommate = () => {
     const addRoomMate = Object.fromEntries(formData.entries());
     console.log(addRoomMate);
 
-    fetch("http://localhost:3000/addRoomMates", {
+    fetch("https://room-matey-server.vercel.app/addRoomMates", {
       method: "POST",
       headers: {
         "content-type": "application/json",

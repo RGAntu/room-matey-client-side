@@ -1,7 +1,8 @@
 @import "tailwindcss";
 @plugin "daisyui";
-
-
+@plugin "daisyui" {
+  themes: all;
+}
 
 a.active{
     color: #A7D477;

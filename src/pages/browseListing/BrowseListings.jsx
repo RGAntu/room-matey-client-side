@@ -15,6 +15,7 @@ const BrowseListings = () => {
               <th>Title</th>
               <th>Location</th>
               <th>Rent</th>
+              <th>Room Type</th>
               <th>Availability</th>
               <th>Action</th>
             </tr>

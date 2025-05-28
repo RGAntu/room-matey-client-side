@@ -7,7 +7,7 @@ const BrowseListings = () => {
   return (
     <div>
       <h2 className="text-3xl text-center font-medium py-5">Browse Listings</h2>
-      <div className="overflow-x-auto w-11/12 mx-auto">
+      <div className="md:overflow-x-auto w-11/12 mx-auto">
         <table className="table">
           {/* head */}
           <thead>
@@ -28,10 +28,14 @@ const BrowseListings = () => {
                 <td>{roommate.rentAmount}</td>
                 <td>{roommate.roomType}</td>
                 <td>{roommate.availability}</td>
-
-                <Link className="btn btn-success" to="/viewDetails">
-                  See More
-                </Link>
+                <td>
+                  <Link
+                    className="btn btn-success"
+                    to={`/viewDetails/${roommate._id}`}
+                  >
+                    See More
+                  </Link>
+                </td>
               </tr>
             ))}
           </tbody>

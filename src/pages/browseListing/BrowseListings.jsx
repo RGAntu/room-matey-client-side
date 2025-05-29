@@ -22,19 +22,19 @@ const BrowseListings = () => {
           </thead>
           <tbody>
             {roomMates.map((roommate) => (
-              <tr key={roommate._id}>
+              <tr key={roommate._id} >
                 <td>{roommate.title}</td>
                 <td>{roommate.location}</td>
                 <td>{roommate.rentAmount}</td>
                 <td>{roommate.roomType}</td>
                 <td>{roommate.availability}</td>
-                <td>
-                  <Link
-                    className="btn btn-success"
-                    to={`/viewDetails/${roommate._id}`}
-                  >
-                    See More
-                  </Link>
+                <td> 
+                <Link 
+                  className="btn btn-success"
+                  to={`/viewDetails/${roommate._id}`}
+                >
+                  See More
+                </Link>
                 </td>
               </tr>
             ))}

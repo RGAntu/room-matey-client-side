@@ -20,7 +20,7 @@ const AddRoommate = () => {
       .then((data) => {
         if (data.insertedId) {
           Swal.fire({
-            title: "Added Successfully!",
+            title: "Roommate Added Successfully!",
             icon: "success",
             draggable: true,
           });

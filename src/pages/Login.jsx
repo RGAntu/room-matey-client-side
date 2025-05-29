@@ -4,6 +4,9 @@ import { toast, ToastContainer } from "react-toastify";
 import { AuthContext } from "../contexts/AuthContext";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
+import { auth } from "../firebase/firebase.init";
+import { FcGoogle } from "react-icons/fc";
 
 const Login = () => {
   const [error, setError] = useState("");
@@ -11,6 +14,25 @@ const Login = () => {
   const location = useLocation();
   const navigate = useNavigate();
   console.log(location);
+
+  const provider = new GoogleAuthProvider();
+
+  const handleGoogleSignIn = () => {
+    console.log("Google sign in clicked");
+
+    signInWithPopup(auth, provider)
+      .then((result) => {
+        console.log(result);
+        toast.success("Login Successfull!");
+        navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        toast.error("Login failed: " + error.message);
+        setError(errorCode);
+      });
+  };
+
   const handleLogIn = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -72,6 +94,14 @@ const Login = () => {
               {error && <p className="text-red-400 text-xs">{error}</p>}
               <button type="submit" className="btn btn-neutral mt-4">
                 Login
+              </button>
+              <button
+                onClick={handleGoogleSignIn}
+                type="button"
+                className="btn bg-[#A7D477] mt-4"
+              >
+                {" "}
+                <FcGoogle size={24} /> Login In with Google
               </button>
               <p className="font-semibold pt-5">
                 Don't Have An Account ?{" "}

@@ -15,6 +15,7 @@ import SignUp from "./pages/SignUp.jsx";
 import AuthProvider from "./contexts/AuthProvider.jsx";
 import PrivateRoute from "./contexts/PrivateRoute.jsx";
 import ViewDetails from "./pages/ViewDetails.jsx";
+import Update from "./pages/Update.jsx";
 
 const router = createBrowserRouter([
   {
@@ -56,14 +57,23 @@ const router = createBrowserRouter([
   },
   {
     path: "viewDetails/:id",
-    // loader: ({ params }) =>
-    // fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
+    loader: ({ params }) =>
+    fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
     element: (
       <PrivateRoute>
         {" "}
         <ViewDetails></ViewDetails>{" "}
       </PrivateRoute>
     ),
+  },
+  {
+    path:"update/:id",
+    loader: ({ params }) =>
+    fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
+    element: <PrivateRoute>
+        {" "}
+        <Update></Update>{" "}
+      </PrivateRoute>
   },
   {
     path: "login",

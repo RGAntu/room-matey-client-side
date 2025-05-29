@@ -57,11 +57,17 @@ const MyLIstings = () => {
               <tr key={roommate._id}>
                 <td>{roommate.title}</td>
                 <td>{roommate.location}</td>
-                <td>{roommate.rentAmount}</td>
+                <td>${roommate.rentAmount}</td>
                 <td>{roommate.roomType}</td>
                 <td>
                   <div>
-                    <button className="btn btn-success mr-5">Update</button>
+                    <Link
+                      className="btn btn-success"
+                      to={`/update/${roommate._id}`}
+                    >
+                      Update
+                    </Link>
+
                     <button
                       onClick={() => handleDelete(roommate._id)}
                       className="btn btn-error"

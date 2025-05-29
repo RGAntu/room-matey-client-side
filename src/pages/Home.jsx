@@ -3,6 +3,7 @@ import { useLoaderData } from "react-router";
 import AddRoommateCard from "../components/AddRoommateCard";
 import Slider from '../components/Slider';
 import FAQ from "../components/FAQ";
+import UseRoomMatey from "../components/UseRoomMatey";
 
 
 const Home = () => {
@@ -33,6 +34,7 @@ const Home = () => {
           <AddRoommateCard key={roommate._id} addRoomMate={roommate} />
         ))}
       </div>
+      <UseRoomMatey></UseRoomMatey>
       <FAQ></FAQ>
     </div>
   );

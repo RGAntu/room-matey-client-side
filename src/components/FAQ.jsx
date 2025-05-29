@@ -2,7 +2,7 @@ import React from "react";
 
 const FAQ = () => {
   return (
-    <div className="w-11/12 mx-auto">
+    <div className="w-11/12 mx-auto my-10">
       <h2 className="text-3xl text-center font-medium py-10">
         Frequently Asked Questions
       </h2>

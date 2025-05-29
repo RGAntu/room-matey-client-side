@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 const Footer = () => {
   return (
-    <footer className="footer sm:footer-horizontal bg-[#A7D477] text-white p-10">
+    <footer className="footer sm:footer-horizontal bg-[#000000] text-white p-10">
       <aside>
         <div className="flex gap-2 items-center">
           <img

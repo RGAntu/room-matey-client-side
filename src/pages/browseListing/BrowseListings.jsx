@@ -30,7 +30,7 @@ const BrowseListings = () => {
                 <td>{roommate.availability}</td>
                 <td> 
                 <Link 
-                  className="btn btn-success"
+                  className="btn bg-[#A7D477]"
                   to={`/viewDetails/${roommate._id}`}
                 >
                   See More

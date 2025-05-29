@@ -42,10 +42,6 @@ const Update = () => {
   return (
     <div>
       <div>
-        <h2>Update Your Info</h2>
-      </div>
-
-      <div>
         <Header></Header>
         <div>
           <div className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10">

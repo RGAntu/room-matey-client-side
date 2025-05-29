@@ -39,10 +39,11 @@ const ViewDetails = () => {
           <div className="p-4 max-w-xl mx-auto">
         <h1 className="text-xl font-bold">{likeCount} people interested in</h1>
         <div className="border p-4 rounded shadow">
-          <p>Title:  {roommate.title}</p>
+          <h2>Title:  {roommate.title}</h2>
           <p>Location: {roommate.location}</p>
           <p>Room Type: {roommate.roomType}</p>
           <p>Contact: {roommate.contact}</p>
+          
           
           <button
             onClick={handleLike}

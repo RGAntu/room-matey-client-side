@@ -62,7 +62,7 @@ const MyLIstings = () => {
                 <td>
                   <div>
                     <Link
-                      className="btn btn-success"
+                      className="btn bg-[#A7D477] mr-5"
                       to={`/update/${roommate._id}`}
                     >
                       Update

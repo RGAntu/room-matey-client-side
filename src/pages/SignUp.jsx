@@ -1,5 +1,5 @@
 import React, { use, useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { toast, ToastContainer } from "react-toastify";
 import { AuthContext } from "../contexts/AuthContext";
 import Header from "../components/Header";
@@ -11,6 +11,7 @@ import { FcGoogle } from "react-icons/fc";
 const SignUp = () => {
   const { createUser, setUser, updateUser } = use(AuthContext);
   const [passwordError, setPasswordError] = useState("");
+   const location = useLocation();
   const navigate = useNavigate();
   console.log(createUser);
 
@@ -22,9 +23,12 @@ const SignUp = () => {
     signInWithPopup(auth, provider)
       .then((result) => {
         console.log(result);
+         toast.success("Login Successfull!");
+        navigate(`${location.state ? location.state : "/"}`);
       })
       .catch((error) => {
         console.log(error);
+        toast.error("Login failed: " + error.message);
       });
   };
 
@@ -132,6 +136,7 @@ const SignUp = () => {
               </button>
               <button
                 onClick={handleGoogleSignIn}
+                type="button"
                 className="btn bg-[#A7D477] mt-4"
               >
                 {" "}

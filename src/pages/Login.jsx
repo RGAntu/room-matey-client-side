@@ -105,7 +105,7 @@ const Login = () => {
               </button>
               <p className="font-semibold pt-5">
                 Don't Have An Account ?{" "}
-                <Link className="text-secondary" to="/signUp">
+                <Link className=" font-extrabold" to="/signUp">
                   SignUp
                 </Link>{" "}
               </p>

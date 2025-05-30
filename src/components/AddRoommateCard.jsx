@@ -8,7 +8,7 @@ import { Link } from "react-router";
 const AddRoommateCard = ({ addRoomMate }) => {
   const { title, location, rentAmount, roomType, availability } = addRoomMate;
   return (
-    <div className="card bg-[#a7d477] shadow-2xl ">
+    <div className="card bg-green-100 shadow-4xl ">
       <div className="card-body">
         <h3 className="text-xl dark:text-black font-medium">{title}</h3>
         <p className="dark:text-black">

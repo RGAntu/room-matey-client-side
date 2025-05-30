@@ -28,11 +28,11 @@ const AddRoommate = () => {
       });
   };
   return (
-    <div className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10">
-      <div className="my-10 text-center">
+    <div className="">
+      <div className="w-full bg-green-100 py-5 my-5 text-center">
         <h2 className="text-3xl font-medium">Add to Find Roommate</h2>
       </div>
-      <form onSubmit={handleAddRoomMate}>
+      <form className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10" onSubmit={handleAddRoomMate}>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* title  */}
           <fieldset className="fieldset bg-base-200 border-base-300 rounded-box border p-4">

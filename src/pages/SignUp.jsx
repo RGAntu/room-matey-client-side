@@ -145,7 +145,7 @@ const SignUp = () => {
 
               <p className="font-semibold pt-5">
                 Already Have An Account ?{" "}
-                <Link className="text-secondary" to="/login">
+                <Link className=" font-extrabold" to="/login">
                   Login
                 </Link>{" "}
               </p>

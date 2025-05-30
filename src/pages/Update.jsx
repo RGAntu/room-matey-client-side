@@ -44,11 +44,10 @@ const Update = () => {
       <div>
         <Header></Header>
         <div>
-          <div className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10">
-            <div className="my-10 text-center">
-              <h2 className="text-3xl font-medium">Update Roommate</h2>
+            <div className="w-full my-10 text-center">
+              <h2 className=" bg-green-100 py-5 text-3xl font-medium">Update Roommate</h2>
             </div>
-            <form onSubmit={handleUpdateRoomMate}>
+            <form onSubmit={handleUpdateRoomMate} className="w-full md:w-8/12 lg:w-8/12 mx-auto p-10">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* title  */}
                 <fieldset className="fieldset bg-base-200 border-base-300 rounded-box border p-4">
@@ -203,7 +202,7 @@ const Update = () => {
                 />
               </div>
             </form>
-          </div>
+          
         </div>
         <Footer></Footer>
       </div>

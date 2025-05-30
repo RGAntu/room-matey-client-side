@@ -16,6 +16,7 @@ import AuthProvider from "./contexts/AuthProvider.jsx";
 import PrivateRoute from "./contexts/PrivateRoute.jsx";
 import ViewDetails from "./pages/ViewDetails.jsx";
 import Update from "./pages/Update.jsx";
+import Loading from "./components/Loading.jsx";
 
 const router = createBrowserRouter([
   {
@@ -27,6 +28,7 @@ const router = createBrowserRouter([
         loader: () =>
           fetch("https://room-matey-server.vercel.app/addRoomMates"),
         element: <Home></Home>,
+        hydrateFallbackElement: <Loading></Loading>,
       },
       {
         path: "addRoommate",
@@ -41,6 +43,7 @@ const router = createBrowserRouter([
         loader: () =>
           fetch("https://room-matey-server.vercel.app/addRoomMates"),
         element: <BrowseListings></BrowseListings>,
+        hydrateFallbackElement: <Loading></Loading>,
       },
       {
         path: "myListings",
@@ -52,28 +55,33 @@ const router = createBrowserRouter([
             <MyLIstings></MyLIstings>
           </PrivateRoute>
         ),
+        hydrateFallbackElement: <Loading></Loading>,
       },
     ],
   },
   {
     path: "viewDetails/:id",
     loader: ({ params }) =>
-    fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
+      fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
     element: (
       <PrivateRoute>
         {" "}
         <ViewDetails></ViewDetails>{" "}
       </PrivateRoute>
     ),
+    hydrateFallbackElement: <Loading></Loading>,
   },
   {
-    path:"update/:id",
+    path: "update/:id",
     loader: ({ params }) =>
-    fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
-    element: <PrivateRoute>
+      fetch(`https://room-matey-server.vercel.app/addRoomMates/${params.id}`),
+    element: (
+      <PrivateRoute>
         {" "}
         <Update></Update>{" "}
       </PrivateRoute>
+    ),
+    hydrateFallbackElement: <Loading></Loading>,
   },
   {
     path: "login",

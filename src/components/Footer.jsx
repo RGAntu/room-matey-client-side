@@ -36,16 +36,16 @@ const Footer = () => {
       <aside>
         <p className="text-xl font-medium">Social</p>
         <div className="flex gap-3">
-          <Link className="hover:text-secondary" to="https://www.facebook.com/">
+          <Link className="hover:text-[#A7D477]" to="https://www.facebook.com/">
             <FaFacebook size={24} />
           </Link>
           <Link
-            className="hover:text-secondary"
+            className="hover:text-[#A7D477]"
             to="https://www.instagram.com/"
           >
             <FaInstagram size={24} />
           </Link>
-          <Link className="hover:text-secondary" to="https://github.com/RGAntu">
+          <Link className="hover:text-[#A7D477]" to="https://github.com/RGAntu">
             <FaGithub size={24} />
           </Link>
         </div>

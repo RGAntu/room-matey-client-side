@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { MdDelete } from "react-icons/md";
 import { Link, useLoaderData } from "react-router";
 import Swal from "sweetalert2";
 
@@ -38,8 +39,8 @@ const MyLIstings = () => {
     });
   };
   return (
-    <div className="py-10">
-      <h2 className="text-3xl text-center font-medium pb-10">My Listings</h2>
+    <div className="my-5">
+      <h2 className="text-3xl bg-green-100 text-center font-medium py-5">My Listings</h2>
       <div className="overflow-x-auto w-11/12 mx-auto">
         <table className="table">
           {/* head */}
@@ -72,7 +73,7 @@ const MyLIstings = () => {
                       onClick={() => handleDelete(roommate._id)}
                       className="btn btn-error"
                     >
-                      Delete
+                      <MdDelete />
                     </button>
                   </div>
                 </td>

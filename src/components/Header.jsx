@@ -64,7 +64,7 @@ const Header = () => {
         <div className="flex items-center gap-2 ">
           <div>
             <img
-              className="w-12 h-12 object-cover"
+              className="w-12 h-12 hidden md:block lg:block object-cover"
               src="https://i.ibb.co/Mj1XbhD/roommatey-logo.png"
               alt="room-matey-logo"
             />

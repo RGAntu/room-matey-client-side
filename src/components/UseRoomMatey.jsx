@@ -1,4 +1,5 @@
 import React from "react";
+import { Zoom } from "react-awesome-reveal";
 
 const UseRoomMatey = () => {
   return (
@@ -12,9 +13,19 @@ const UseRoomMatey = () => {
           />
         </figure>
         <div className="card-body lg:w-1/2">
-          <h2 className="card-title text-2xl font-semibold mb-4">
-            Why Use Room Matey?
-          </h2>
+          <Zoom
+            triggerOnce
+            duration={800}
+            delay={100}
+            damping={0.5}
+            cascade={false}
+            fraction={0.2}
+            direction="in"
+          >
+            <h2 className="card-title text-2xl font-semibold mb-4">
+              Why Use Room Matey?
+            </h2>
+          </Zoom>
           <p className="text-base leading-relaxed text-gray-700">
             Room Matey is your trusted destination for finding roommates,
             flatmates, or co-living spaces with ease. We understand that

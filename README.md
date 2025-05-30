@@ -1,12 +1,24 @@
-# React + Vite
+# 🏡 Room Matey
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Room Matey** is your trusted platform for finding roommates, flatmates, and co-living spaces. Designed with students and young professionals in mind, Room Matey simplifies the search for shared housing by connecting users based on compatibility, preferences, and verified listings.
 
-Currently, two official plugins are available:
+🌐 **Live Site URL**: [https://room-matey.web.app/](https://room-matey.web.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔍 **Smart Roommate Matching**  
+  Easily find compatible roommates based on lifestyle preferences, habits, and values.
+
+- 🏠 **Verified Listings for Co-living & Flats**  
+  Browse thousands of trusted listings across major cities, with filters for budget, location, and amenities.
+
+- 💬 **Secure Messaging System**  
+  Communicate safely with potential roommates or landlords before making any commitments.
+
+- 🌎 **International Support**  
+  Room Matey is available in major U.S. cities and across Bangladesh, with plans to expand globally.
+
+- 🔐 **Protected Profiles & ID Verification**  
+  Ensures a safe and trusted community through verified accounts and user reviews.

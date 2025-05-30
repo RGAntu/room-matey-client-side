@@ -14,11 +14,11 @@
 - 🏠 **Verified Listings for Co-living & Flats**  
   Browse thousands of trusted listings across major cities, with filters for budget, location, and amenities.
 
-- 💬 **Secure Messaging System**  
-  Communicate safely with potential roommates or landlords before making any commitments.
+- 📍 Localized Support in Bangladesh  
+  Room Matey currently serves users across major cities in Bangladesh, including Dhaka, Chittagong, Rajshahi, Comilla, and Gazipur.
 
-- 🌎 **International Support**  
-  Room Matey is available in major U.S. cities and across Bangladesh, with plans to expand globally.
+- 📢 Easy Contact Options  
+  Listings include direct contact information so users can reach out via phone, email, or external platforms of their choice.
 
 - 🔐 **Protected Profiles & ID Verification**  
   Ensures a safe and trusted community through verified accounts and user reviews.
